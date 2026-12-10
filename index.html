@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Екатерина Шафиева — маркетинг</title>
+<meta name="claude:search" content="Лендинг маркетолога и наставника экспертов в розово-красной гамме: фото эксперта в красных кругах с всплывающими сообщениями учеников, заголовок «Business era», счётчик довольных учеников и кнопка кейсов, видео-отзывы кружочками и запись на аудит блога и бизнеса.">
+<meta name="description" content="Добро пожаловать в эру клиентов. Аудит блога и бизнеса + стратегия привлечения клиентов для экспертов. 1000+ учеников.">
+<meta property="og:title" content="Добро пожаловать в эру клиентов — Екатерина Шафиева">
+<meta property="og:description" content="Аудит блога и бизнеса + стратегия привлечения новых клиентов. 1000+ довольных учеников.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: женский бизнес-коучинг — тёплый, смелый, «твоя новая эра»
+   IDEA   сайт бизнес-коуча: героиня в красных кругах, а вокруг — сообщения учеников, как на её телефоне
+   PICTURE вырезанное фото Кати на двух кругах (коралл + красный), сообщения и уведомления вылетают по очереди
+   COLOUR пудрово-розовый #fbe0e1, бордо #5a1216, красный #c8102e, коралл #e8847f
+   TYPE   Oswald 700 (огромный капс) + Playfair Display + Montserrat (как на референсе)
+   LAYOUT ноутбук: фото с кругами слева, текст справа, бордовая лента снизу; телефон: заголовок → фото → кнопки */
+:root{color-scheme:light;--bg:#fbe0e1;--bg2:#fff6f5;--ink:#2a1415;--br:#5a1216;--red:#c8102e;--cor:#e8847f;--mute:#7a5a5c;--line:#f0c9cb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg2);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;width:100%}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}
+.big{font:700 clamp(44px,7.4vw,104px)/.92 Oswald,Impact,sans-serif;text-transform:uppercase;color:var(--br);margin:0;letter-spacing:-.005em}
+.it{font:italic 400 clamp(28px,3.6vw,50px)/1.05 "Playfair Display",Georgia,serif;color:var(--br);margin:0}
+.h2{font:700 clamp(36px,5vw,66px)/.98 Oswald,Impact,sans-serif;text-transform:uppercase;margin:0}
+.h2 em{font:italic 400 .82em "Playfair Display",serif;text-transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 32px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:#e0475a}
+.btn.wt{background:#fff;color:var(--br)}.btn.wt:hover{background:var(--red);color:#fff}
+.btn:focus-visible,input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--br);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(4vw,16px);max-width:none}
+.logo{border-left:3px solid var(--red);padding-left:10px;text-decoration:none;line-height:1.05}
+.logo b{display:block;font:700 22px Oswald,sans-serif;color:var(--br);text-transform:uppercase}
+.logo i{font:italic 400 16px "Playfair Display",serif;color:var(--br)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0 6px 0 auto;padding:0}
+.nav ul a{font:600 15px Oswald,sans-serif;text-transform:uppercase;text-decoration:none;color:var(--br)}
+.nav ul a:hover,.nav ul a.cur{color:var(--red)}
+.nav .btn{min-height:44px;padding:0 22px}
+@media(max-width:860px){.nav ul{display:none}}
+@media(max-width:600px){.logo b{font-size:17px;white-space:nowrap}.logo i{font-size:13px;white-space:nowrap}.nav .btn{padding:0 14px;font-size:12px;white-space:nowrap;min-height:40px}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><b>Екатерина Шафиева</b><i>маркетолог</i></a>
+  <ul><li><a href="#top" class="cur">Главная</a></li><li><a href="#cases">Кейсы</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#video">Кружочки</a></li><li><a href="#" data-open="audit">Личный аудит</a></li><li><a href="#contacts">Контакты</a></li></ul>
+  <a class="btn" href="#" data-open="quiz">Квиз с подарком*</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--bg),#f9d3d5);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:center;padding:clamp(16px,3vw,40px) max(4vw,16px) 0;max-width:1320px}
+.pic{position:relative;aspect-ratio:1/1.04;align-self:end}
+.c1{position:absolute;left:-4%;right:-4%;bottom:-8%;aspect-ratio:1;border-radius:50%;background:#f4c1c3}
+.c2{position:absolute;left:10%;right:10%;bottom:4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6b3b8,#eb9097 75%)}
+.me{position:absolute;inset:-4% -2% 0;background:url(photos/hero3.webp) center bottom/contain no-repeat;z-index:1;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
+.notes{position:absolute;z-index:3;left:-6%;top:50%;width:min(66%,320px);display:flex;flex-direction:column;gap:10px;pointer-events:none}
+.nt{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;align-items:start;background:#fffffff0;border-radius:18px 18px 18px 6px;padding:10px 12px;box-shadow:0 16px 34px -16px #5a121666;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both;text-align:left}
+.nt.out{animation:fade .4s forwards}
+.nt i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 15px Montserrat;font-style:normal;background:linear-gradient(135deg,#f08a92,var(--red))}
+.nt i.dk{background:#f08a92}.nt i.gr{background:#2fa866}
+.nt b{display:block;font-size:13px;line-height:1.25}.nt span{display:block;font-size:14px;line-height:1.35;color:var(--ink)}
+.nt.sys span{color:var(--mute);font-size:13px}.nt span em{font-style:normal;font-weight:800;color:var(--red)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:0;transform:translateY(-12px) scale(.95)}}
+.txt{padding-bottom:clamp(28px,5vw,64px)}
+.txt .big{margin:6px 0 18px}
+.sub{font:400 clamp(19px,1.9vw,25px)/1.3 "Playfair Display",serif;color:var(--br);max-width:24em;margin:0 0 26px}
+.sub i{font-style:italic}
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-bottom:28px}
+.av{display:flex}
+.av span{width:46px;height:46px;border-radius:50%;border:3px solid var(--bg);margin-left:-12px;background:center/cover #f3b0b4;display:grid;place-items:center;font:800 14px Montserrat;color:#fff}
+.av span:first-child{margin-left:0}
+.proof .t b{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.stars{color:#f5b301;letter-spacing:2px;font-size:17px}.rt{font-size:15px;margin-left:4px}
+.proof .t{line-height:1.3}
+.proof .t div{color:var(--ink);font-size:15px}
+.proof .lk{color:inherit;text-decoration:none;font-size:inherit;font-weight:inherit}
+.proof a{font-weight:800;color:var(--red);font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas .btn{text-align:center;line-height:1.3;padding:14px 34px;max-width:100%}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;text-align:center}
+ .txt{display:contents}
+ .it{order:1}.txt .big{order:2;margin:2px 0 0}.pic{order:3;width:min(100%,440px);margin:0 auto}.sub{order:4;margin:18px auto 0}.proof{order:5;justify-content:center;margin:0}.ctas{order:6;justify-content:center;padding-bottom:36px}
+ .notes{left:auto;right:-2%;top:52%;width:min(68%,270px)}
+}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div class="pic">
+    <div class="c1"></div><div class="c2"></div>
+    <div class="me" role="img" aria-label="Екатерина Шафиева"></div>
+    <div class="notes" id="notes" aria-hidden="true"></div>
+  </div>
+  <div class="txt">
+    <p class="it">Welcome to your</p>
+    <h1 class="big">Business era</h1>
+    <p class="sub">Помогаю <i>амбициозным</i> женщинам превратить <i>страсть</i> в <i>прибыль</i> без выгорания</p>
+    <div class="proof">
+      <div class="av" id="av"></div>
+      <div class="t"><span class="stars">★★★★★</span> <span class="rt">5.0</span><div>Мне доверяют <a href="#reviews" class="lk"><b>1000+</b> довольных учеников</a></div></div>
+      <a href="#reviews">Смотреть отзывы →</a><a href="#cases">Перейти в кейсы →</a>
+    </div>
+    <div class="ctas"><a class="btn" id="lesson" href="https://t.me/shafievakatya/825" target="_blank" rel="noopener">Смотреть бесплатно урок про все способы привлечения клиентов в 2027 году</a></div>
+  </div>
+</div></header>
+
+<style>
+.strip{background:#f4c1c3;color:var(--br);overflow:hidden}
+.strip .wrap{display:flex;align-items:center;gap:28px;padding:22px max(4vw,16px);max-width:1320px}
+.strip p{margin:0;font:400 clamp(20px,2vw,26px) "Playfair Display",serif;white-space:nowrap}
+.strip p i{font-style:italic}
+.run{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.run div{display:flex;width:max-content;animation:run 30s linear infinite}
+.run span{padding:0 26px;white-space:nowrap;font:700 19px Oswald,sans-serif;text-transform:uppercase}
+.run span:nth-child(even){font:italic 400 21px "Playfair Display",serif;text-transform:none}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(max-width:600px){.strip .wrap{flex-direction:column;gap:10px}.run{width:100%}}
+</style>
+<div class="strip"><div class="wrap"><p>Со мной <i>работают:</i></p><div class="run"><div id="run"></div></div></div></div>
+
+<style>
+.cases{background:var(--bg2)}
+.ctop{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}
+.cases .h2{color:var(--br)}
+.ctop p{margin:12px 0 0;color:var(--mute);max-width:32em}
+.nums{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:22px}
+.nums div{background:var(--bg);border-radius:20px;padding:22px 24px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.nums b{display:block;font:700 clamp(38px,4.6vw,60px)/1 Oswald,sans-serif;color:var(--red);white-space:nowrap}
+.nums span{color:var(--br);font:italic 400 clamp(22px,2.4vw,30px) 'Playfair Display',serif}
+.cards{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;align-items:stretch;scrollbar-width:thin}
+.cs{flex:0 0 clamp(270px,26vw,330px);scroll-snap-align:start;background:#fff;border-radius:28px;padding:18px 18px 24px;box-shadow:0 18px 40px -26px #c8102e55;display:flex;flex-direction:column}
+.cs .nk{text-align:center;font-size:17px;color:var(--mute);margin:2px 0 12px}
+.cs .ph{aspect-ratio:1/1;border-radius:24px;background:#eee center/cover no-repeat;box-shadow:inset 0 0 0 1px #0000000d}
+.cs .ph.tx{display:grid;place-content:center;text-align:center;background:linear-gradient(150deg,#fbe0e1,#f4c1c3)}
+.cs .ph.tx b{font:700 44px/1 Oswald,sans-serif;color:var(--red)}.cs .ph.tx span{color:var(--br);margin-top:8px;font-size:14px}
+.cs .ab{margin:16px 2px 0;font-size:15px;line-height:1.4}
+.cs .ab b{display:block;font:700 24px/1.15 Oswald,sans-serif;color:var(--red);margin-top:2px}
+.cs p{margin:10px 2px 0;font-size:14px;line-height:1.5;color:#4a3a3c}
+.cd{border:1.5px solid var(--line);border-radius:20px;padding:24px;background:#fff;display:flex;flex-direction:column}
+.cd b{font:700 30px/1 Oswald,sans-serif;color:var(--br);white-space:nowrap}
+.cd small{display:block;color:var(--red);font-weight:700;margin-top:6px}
+.cd h3{margin:16px 0 2px;font:italic 600 21px "Playfair Display",serif;color:var(--br)}
+.cd p{margin:8px 0 0;font-size:15px}
+.note{font-size:13px;color:var(--mute);margin-top:16px}
+@media(max-width:860px){.nums{gap:8px}.nums div{padding:16px 12px}}
+</style>
+<section class="band cases" id="cases"><div class="wrap">
+  <div class="ctop">
+    <div><h2 class="h2">Кейсы <em>учеников</em></h2><p>Точка А → точка Б: листай вправо</p></div>
+    <div class="arr"><button type="button" data-ca="-1" aria-label="Назад">←</button><button type="button" data-ca="1" aria-label="Вперёд">→</button></div>
+  </div>
+  <div class="nums"><div><b data-n="1000">1000+</b><span>учеников и кейсов</span></div></div>
+  <div class="cards" id="cards"></div>
+  <p class="note">Результаты индивидуальны и зависят от ниши, вовлечённости и выполнения рекомендаций.</p>
+</div></section>
+
+<style>
+.tr{background:transparent}
+#reviews{background:var(--bg2)}
+.tr .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.tr .h2{color:var(--br)}
+.tr .top p{margin:12px 0 0;color:var(--mute)}
+.arr{display:flex;gap:8px}
+.arr button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);font-size:20px;cursor:pointer}
+.arr button:hover{background:var(--red);color:#fff}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;align-items:stretch;scrollbar-width:thin}
+.bub{flex:0 0 clamp(280px,26vw,340px);scroll-snap-align:start;margin:0;border-radius:26px;padding:22px 16px 18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:340px;background:radial-gradient(circle at 20% 15%,#ffffff22 0 2px,transparent 3px) 0 0/38px 38px,radial-gradient(circle at 70% 60%,#ffffff1a 0 1.5px,transparent 2.5px) 0 0/52px 52px,linear-gradient(160deg,#8c86c4,#b99ac6 55%,#d9a7c0);box-shadow:0 18px 40px -26px #5a1216aa}
+.msg{position:relative;align-self:flex-start;max-width:92%;background:#fff;color:#1c1c1e;font:400 15px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:8px 12px 18px;border-radius:18px 18px 18px 6px;box-shadow:0 1px 1px #0000001f}
+.msg:last-child::before{content:"";position:absolute;left:-6px;bottom:0;width:14px;height:14px;background:radial-gradient(circle at 0 0,transparent 13px,#fff 14px)}
+.msg time{position:absolute;right:10px;bottom:4px;font-size:11px;color:#8e8e93}
+.msg+.msg{border-top-left-radius:6px}
+.shot{flex:0 0 auto;width:clamp(230px,22vw,290px);scroll-snap-align:start;margin:0}
+.shot img{width:100%;display:block;border-radius:22px;border:6px solid #fff;box-shadow:0 18px 40px -22px #c8102e66;background:#fff}
+.shot figcaption{margin-top:10px;font:italic 400 17px "Playfair Display",serif;color:var(--br);text-align:center}
+</style>
+<section class="band tr" id="reviews"><div class="wrap">
+  <div class="top"><div><h2 class="h2">Отзывы <em>учениц</em></h2><p>Настоящие сообщения учениц: листай вправо</p></div>
+  <div class="arr"><button type="button" data-sc="-1" aria-label="Назад">←</button><button type="button" data-sc="1" aria-label="Вперёд">→</button></div></div>
+  <div class="shots" id="shots" tabindex="0"></div>
+</div></section>
+
+<style>
+.rev{background:#f9d6d8;color:var(--br)}
+.rev .h2 em{color:var(--red)}
+.rev .lead{color:var(--mute);max-width:34em;margin:14px 0 36px}
+.circles{display:flex;gap:clamp(18px,3vw,36px);align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.circles>*{flex:0 0 auto;scroll-snap-align:start}
+.vc{width:clamp(220px,26vw,300px);text-align:center}
+.vbox{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;border:4px solid #fff;cursor:pointer;background:#f4c1c3;box-shadow:0 16px 34px -18px #c8102e66}
+.vbox video{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06)}
+.vbox .pl{position:absolute;inset:auto 0 14px;margin:auto;width:58px;height:58px;border-radius:50%;background:#fff;display:grid;place-items:center;border:0;cursor:pointer;box-shadow:0 8px 20px #0004}
+.vbox .pl::after{content:"";border-left:18px solid var(--red);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vbox.on .pl{opacity:0}
+.vc p{margin:14px 0 0;font:italic 400 18px/1.3 "Playfair Display",serif;color:var(--br)}
+.vc small{display:block;margin-top:6px;color:var(--red);font-size:13px;font-weight:600}
+.more{display:flex;flex-direction:column;justify-content:center;gap:14px;max-width:300px;align-self:center}
+.more p{margin:0;font:400 22px/1.3 "Playfair Display",serif}
+</style>
+<section class="band rev" id="video"><div class="wrap">
+  <div class="tr"><div class="top" style="margin:0"><h2 class="h2">Отзывы <em>кружочками</em></h2><div class="arr"><button type="button" data-cc="-1" aria-label="Назад">←</button><button type="button" data-cc="1" aria-label="Вперёд">→</button></div></div></div>
+  <p class="lead">Включи звук и послушай, что говорят ученики своими словами.</p>
+  <div class="circles" id="circles">
+    <div class="more"><p>Ещё сотни отзывов, скриншотов и кружочков в моём канале</p><a class="btn" href="https://t.me/otz_kates" target="_blank" rel="noopener">Смотреть все отзывы</a></div>
+  </div>
+</div></section>
+
+<style>
+.audit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.port{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border-radius:24px;display:block;margin-bottom:24px}
+.audit .h2{color:var(--br)}
+.list{list-style:none;padding:0;margin:22px 0 0}
+.list li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list li::before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800}
+form{background:var(--bg);padding:clamp(22px,3vw,36px);border-radius:24px}
+form h3{margin:0 0 4px;font:700 28px/1.1 Oswald,sans-serif;text-transform:uppercase;color:var(--br)}
+form>div>p{margin:0 0 14px;color:var(--mute);font-size:15px}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 6px}
+input{width:100%;min-height:50px;padding:12px 16px;border:1.5px solid #f3c2c5;border-radius:14px;background:#fff;font:16px Montserrat,sans-serif;color:var(--ink)}
+.err{color:#b3261e;font-size:13px;min-height:16px;margin-top:3px}
+form .btn{width:100%;margin-top:14px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mute);font-weight:400}
+.agree input{width:20px;height:20px;min-height:20px;margin-top:2px;flex:none}
+.done{display:none;text-align:center;padding:24px 4px}
+.done p{color:var(--mute)}
+@media(max-width:860px){.audit .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band audit" id="audit"><div class="wrap">
+  <div>
+    <img class="port" src="photos/portrait2.jpg" alt="Екатерина Шафиева">
+    <h2 class="h2">Бесплатный аудит <em>блога и бизнеса</em></h2>
+    <ul class="list">
+      <li>Разберу твою рекламу: что сливает бюджет, а что можно усилить</li>
+      <li>Сделаю диагностику блога и покажу, где теряются клиенты</li>
+      <li>Скажу, что добавить: лид-магниты, кодовые слова, воронку</li>
+      <li>Дам стратегию привлечения новых клиентов под твою нишу</li>
+    </ul>
+  </div>
+  <form id="f" novalidate>
+    <div id="fb">
+      <h3>Анкета на бесплатный аудит</h3>
+      <p>Заполни анкету, и мы напишем тебе, чтобы подобрать время.</p>
+      <label for="name">Имя</label><input id="name" autocomplete="given-name" placeholder="Как к тебе обращаться"><div class="err" id="e-name"></div>
+      <label for="contact">Телефон или ник в Telegram</label><input id="contact" placeholder="+7 900 000-00-00 или @nick"><div class="err" id="e-contact"></div>
+      <label for="niche">Ниша и ссылка на блог</label><input id="niche" placeholder="Психолог, instagram.com/…">
+      <label class="agree"><input type="checkbox" id="ok"><span>Согласна на обработку персональных данных и с <a href="policy.html" class="pol">политикой конфиденциальности</a></span></label><div class="err" id="e-ok"></div>
+      <button class="btn" type="submit">Записаться на аудит</button>
+    </div>
+    <div class="done" id="done"><h3>Заявка готова!</h3><p>Текст скопирован. Отправь его мне в Telegram, чтобы забронировать место.</p><a class="btn" id="tg2" href="https://t.me/kates_ro" target="_blank" rel="noopener">Открыть Telegram</a></div>
+  </form>
+</div></section>
+
+<style>
+.ct{background:var(--bg);text-align:center}
+.ct .h2{color:var(--br)}
+.ct p{margin:0 0 30px}
+.ct .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.ct .btn{min-height:60px}
+.ct .cw{display:block;max-width:34em;margin:22px auto 0;line-height:1.35;font:italic 400 19px "Playfair Display",serif;color:var(--br)}
+.ct .cw b{font:700 20px Oswald,sans-serif;color:var(--red);letter-spacing:.04em}
+</style>
+<section class="band ct" id="contacts"><div class="wrap">
+  <h2 class="h2">Контакты <em>и связь со мной</em></h2>
+  <p></p>
+  <div class="row"><a class="btn wt" id="tgch" href="https://t.me/otz_kates" target="_blank" rel="noopener">Мой Telegram-канал</a><a class="btn" id="tgme" href="https://t.me/kates_ro?text=%D0%90%D0%A3%D0%94%D0%98%D0%A2" target="_blank" rel="noopener">Написать мне в Telegram</a></div>
+  <span class="cw">По кодовому слову <b>«АУДИТ»</b> мне в личные сообщения в Telegram ты можешь получить личный разбор стратегии на ближайшие 2 месяца: как тебе увеличить прибыль</span>
+</div></section>
+
+<style>
+.ov{position:fixed;inset:0;z-index:50;background:#2a141599;display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.md{background:var(--bg2);border-radius:24px;width:min(100%,520px);max-height:92svh;overflow:auto;padding:clamp(22px,4vw,36px);position:relative}
+.md .x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:22px;cursor:pointer;color:var(--br)}
+.md h3{margin:0 40px 6px 0;font:700 28px/1.1 Oswald,sans-serif;text-transform:uppercase;color:var(--br)}
+.md .q{color:var(--mute);font-size:14px;margin:0 0 14px}
+.md .bar{height:6px;border-radius:6px;background:var(--bg);margin-bottom:18px;overflow:hidden}.md .bar i{display:block;height:100%;background:var(--red);transition:.3s}
+.opts{display:grid;gap:10px}
+.opts button{min-height:52px;text-align:left;padding:12px 18px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font:600 16px Montserrat;color:var(--ink);cursor:pointer}
+.opts button:hover{border-color:var(--red);color:var(--red)}
+.md label{margin-top:10px}
+.md .btn{width:100%;margin-top:16px}
+.md .ok{text-align:center}
+.md .ok p{color:var(--mute)}
+</style>
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="md"><button class="x" type="button" id="x" aria-label="Закрыть">×</button><div id="mb"></div></div></div>
+
+<style>
+footer{background:#f4c1c3;color:var(--br);font-size:14px;padding:28px max(4vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
+footer a{color:var(--red)}
+</style>
+<footer><div class="wrap"><span id="req">ИП Шафиева Екатерина Романовна · ИНН 022407074073 · ОГРНИП 322028000148834</span><span><a href="policy.html" class="pol">Политика конфиденциальности</a> · <a href="https://selkovakata37-coder.github.io/tarif-shafieva/oferta.html" target="_blank" rel="noopener">Договор-оферта</a> · Telegram <a href="https://t.me/kates_ro" target="_blank" rel="noopener">@kates_ro</a></span></div></footer>
+
+<script>
+{
+/* ====== НАСТРОЙКИ ====== */
+const CONFIG={tgChannel:'https://t.me/otz_kates',tg:'kates_ro',vkPixel:'',policyUrl:'policy.html',requisites:'ИП Шафиева Екатерина Романовна · ИНН 022407074073 · ОГРНИП 322028000148834',freeUrl:'',lessonUrl:'https://t.me/shafievakatya/825'}; // lessonUrl — ссылка на Telegram-канал с уроком
+
+const N=[
+ {a:'Л',n:'Локи',t:'Катя😱 скажите мне где сделать лям за 2 недели…. Как мы с тобой сделали, не поверят'},
+ {a:'О',s:1,n:'Олеся',t:'прокомментировала: <em>«УРОК»</em>'},
+ {a:'А',n:'Алина',t:'Ура! У меня уже 20 новых записей в этом месяце'},
+ {a:'🤖',c:'dk',s:1,n:'Бот',t:'отправил урок в директ'},
+ {a:'Г',n:'Гульнар',t:'бегу покупать себе артефакт новенький мак бук 🥰'},
+ {a:'С',n:'Света',t:'Факт за наставничество: 86 500 ₽ и 72 клиента 🔥'},
+ {a:'К',s:1,n:'Ксюша',t:'прокомментировала: <em>«УРОК»</em>'},
+ {a:'Т',n:'Татьяна',t:'С мая я уже не работаю в салоне, клиенты идут из Инстаграма!'},
+ {a:'✓',c:'gr',s:1,n:'Новая запись',t:'Пятница, 15:00'},
+ {a:'Д',n:'Диана',t:'С первого созвона смогла продать своё обучение ❤️'},
+ {a:'К',n:'Ксения',t:'Это первое обучение, с которого я действительно заработала, почти с первой недели'},
+ {a:'✉',c:'dk',s:1,n:'Новое сообщение',t:'Здравствуйте, подскажите стоимость?'},
+ {a:'А',n:'Анастасия',t:'До тебя блог принёс 0 клиентов, а за время работы — уже 4'},
+ {a:'Г',n:'Гульназ',t:'Мои рилсы стали хвалить, даже просят помочь сделать так же 😁'},
+ {a:'К',n:'Ксюша',t:'Новый курс оплачен, однодневный за 10.000₽ 🥰'},
+ {a:'М',n:'Маргарита',t:'Обучение на 100% приучило меня регулярно делать что-то'},
+ {a:'✓',c:'gr',s:1,n:'Заявка на аудит',t:'Новая анкета с сайта'},
+ {a:'Н',n:'Настя',t:'Благодаря тебе я наконец-то вышла из выгорания'},
+ {a:'А',n:'Аня',t:'За декабрь вышло 18 300, с записью на январь — 25 500'},
+ {a:'И',n:'Ирина',t:'Спасибо, что помогла сделать все скрипты!'}
+];
+const notes=document.getElementById('notes');let ni=0;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const max=()=>innerWidth<860?2:3;
+const push=()=>{const x=N[ni++%N.length];const d=document.createElement('div');d.className='nt'+(x.s?' sys':'');d.innerHTML=`<i class="${x.c||''}">${x.a}</i><div><b>${x.n}</b><span>${x.t}</span></div>`;notes.appendChild(d);
+ const all=notes.querySelectorAll('.nt:not(.out)');if(all.length>max()){const o=all[0];o.classList.add('out');setTimeout(()=>o.remove(),400)}};
+push();push();if(innerWidth>=860)push();if(!reduce)setInterval(push,2000);
+
+document.getElementById('av').innerHTML=['alena_gru','cosm_elina','ilyushkina_','kretova.ek','k_ogri_nails'].map(n=>`<span style="background-image:url(cases/${n}.jpg);background-size:240%;background-position:50% 12%"></span>`).join('');
+
+const niches=['Психологи','коучи','Бьюти-мастера','нутрициологи','Онлайн-школы','преподаватели','Фитнес-тренеры','стилисты','Продюсеры','эксперты'];
+const r=niches.map(x=>`<span>${x}</span>`).join('');document.getElementById('run').innerHTML=r+r;
+
+const cases=[
+ {n:'@alena_gru',a:'15 000 ₽',b:'1 000 070 ₽',d:'Мастер-бровист, вышла из декрета, доход в лучшем случае 15 000 ₽. С первого тарифа забила клиентскую базу и вышла на 55 000 ₽, на втором запустили наставничество и заработали 1 070 000 ₽.'},
+ {n:'@ilyushkina_',a:'60 000 ₽',b:'1 430 000 ₽',d:'Оля — сильный кейс, идущий быстро к масштабу. Продукт для мастеров, выстроенная система привлечения клиентов, +700 подписчиков и 1 430 000 ₽ за 6 недель.'},
+ {n:'@cosm_elina',a:'700 000 ₽',b:'1 250 000 ₽',d:'Сделали 550 тыс. с продажи сразу после обучения, при этом выполнено было всего 30% задач. И это 2 месяца работы.'},
+ {n:'@loky_ognev',a:'250–300 тыс. ₽ с сарафана, 193 подписчика',b:'1 000 000+ ₽',d:'Ниша — метафизика. Клиенты приходили нестабильно и только по сарафанному радио. За 2,5 недели совместной работы — 730 тысяч, а к концу — больше миллиона. +4000 аудитории и клиенты через блог.'},
+ {n:'@kretova.ek',a:'45 000 ₽',b:'630 000 ₽',d:'Пришла мастером маникюра с доходом 45к, параллельно работала в скорой помощи. Создали наставничество для мастеров, научилась делегировать и заработала 630 000 ₽.'},
+ {n:'@keratin_shagapova',a:'12 000 ₽ и 300 подписчиков',b:'500 000 ₽',d:'Лера работала официанткой, пара клиентов на кератин в месяц. Выстроили блог и воронку: за 6 недель вышла на 500 тысяч и полгода держит 300–400 тысяч чистыми.'},
+ {n:'@purpur_mary',a:'80 000 ₽',b:'240 000 ₽',d:'Сделали запуск офлайн-курсов. Не было понимания продаж, упаковки и прогревов, было много страхов. Вышла на 240 000 ₽ в месяц, умеет продавать и стала узнаваемой.'},
+ {n:'@eni_enichka',a:'140 000 ₽',b:'210 000 ₽',d:'Женя хотела выйти на 200 000 ₽ и купить новый аппарат. За 3 недели работы подняли доход до 210 000 ₽, она заказала аппарат и закрыла рассрочку.'},
+ {n:'@inad_nailufa',a:'60 000 ₽',b:'164 000 ₽',d:'Аделя пришла за клиентской базой и стабильностью. Доход вырос в 2 раза: 134 000 ₽ за время работы и запись наперёд на 164 000 ₽. Запросы приходят стабильно, база ×2.'},
+ {n:'@semenova.nails',a:'30 000 ₽',b:'127 700 ₽',d:'Работала в салоне и очень уставала. За месяц интенсивной работы — 91 000 ₽, за 6 недель — 127 700 ₽. Начала вести сторис, делать прогревы, упаковала Инстаграм и ушла из салона.'},
+ {n:'@k_ogri_nails',a:'45 000 ₽',b:'100 000 ₽',d:'Выполняя задачи на 20%, за 6 недель Катя получила кейс, которого сама не ожидала: цель была 75 000 ₽, а сделали 100 000 ₽.'},
+ {n:'@cocos.nailbeauty',a:'45–50 000 ₽',b:'90 000 ₽',d:'«Теперь я знаю подход к каждому клиенту и не боюсь выходить в сторис с говорящей головой. А ещё я теперь куратор у Кати».'},
+ {n:'@theonly.nails',a:'0 ₽',b:'60 000 ₽',d:'Создали продукт с упором на продажи: конверсия 90%, клиенты на высокий чек, сотрудничество с крупными брендами, доход от курсов +60 000 ₽.'},
+];
+document.getElementById('cards').innerHTML=cases.map(c=>`<article class="cs"><div class="nk">${c.n}</div>${c.big?`<div class="ph tx"><b>${c.big}</b><span>₽ в месяц за 6 недель</span></div>`:`<div class="ph" style="background-image:url(${c.img||'cases/'+c.n.slice(1)+'.jpg'})"></div>`}<div class="ab">Точка А: ${c.a}<b>Точка Б: ${c.b}</b></div><p>${c.d}</p></article>`).join('');
+const cards=document.getElementById('cards');document.querySelectorAll('[data-ca]').forEach(b=>b.onclick=()=>cards.scrollBy({left:+b.dataset.ca*(cards.querySelector('.cs').offsetWidth+20)*2,behavior:'smooth'}));
+
+const RV=[
+ ['86 500 ₽ и 72 клиента','факт заработанных денег за наставничество: 86 500\nфакт клиентов за наставничество: 72\n⁃ заработала 50 000 (хехе, даже больше!)\n⁃ нашла 30 клиенток (больше чем в 2 раза!)\n⁃ научилась искать свою целевую аудиторию\n⁃ стала более уверенной в своей работе'],
+ ['Ушла из салона','С мая я уже не работаю в салоне, хотя изначально думала что уволюсь только в июне или июле. Но оказалось всё намного быстрее и даже лучше, чем я ожидала. Я наконец-то начала вести Инстаграм и удивлена, что оттуда сейчас идут клиенты 🥳'],
+ ['139 400 ₽ в месяц','Цели на курс наставничества:\n✓ Увеличить заработок до 130.000₽ в месяц (139.400₽)\n✓ Увеличить продажи курсов (продала 4 курса стоимостью 52.000₽)\n✓ Заработать до 20 сентября 150.000₽ (203.400₽)\n\nБлагодарна себе за такой шаг поработать с наставником, это был крутой опыт 🔥❤️'],
+ ['128 300 ₽ за наставничество','За время наставничества\nДоход факт: 128 300\nКлиентов факт: 80\nПроцедур факт: 87\nНовых клиентов факт: 16'],
+ ['Блог ожил: 0 → 4 клиента','До тебя мой блог просто мёртв был — я завела этот аккаунт в 2023 году, и он принёс мне 0 клиентов. А за время нашего сотрудничества — уже 4. Я наконец-то выкладываю рилсы, карусели, блог ожил. Ты первый наставник, которому действительно важен результат, и это видно ❤️'],
+ ['Цели выполнены','Ощутимые цели выполнила:\n1500 подписчиков в Инстаграм\nЗаработать 50к за курс\nУвеличить продажи в 2 раза\nУвеличить охваты в 2 раза\n\nНеощутимые: проработать страхи, увеличить средний чек через ценность продукта и самоценность'],
+ ['Продажа с первого созвона','Сделала 2 продажи за время обучения с тобой, хотя когда заходила, очень боялась, что даже ни одной не сделаю. Продала с первого раза первый свой курс, и мотивация поднялась делать дальше 🔥 Больше половины стоимости курса отбила!'],
+ ['Чек 7 800 ₽','Клиентку отпустила, чек на 7800\nЭто у меня первый такой 💪'],
+ ['Новые записи','Записались на титановую нить 👍\nСегодня ещё одна девочка новая записалась, на маникюр.\nЕсли честно, я очень рада, что записалась к тебе. Я вижу, что если всё правильно и контролированно делать, успех неизбежен 😁'],
+ ['18 300 → 25 500 ₽ с нуля','Привет, за декабрь у меня вышло 18300, если суммировать запись будущую с января, то получается 25500'],
+ ['Заработала с первой недели','Это первое обучение, с которого я действительно заработала, вот прям реально почти с первой недели. Теперь я понимаю, как искать клиентов 😁 Я уверена, если буду делать всё, то результат будет в разы больше!'],
+ ['Курсы по 10 000 ₽','Новый курс оплачен, однодневный за 10.000₽ 🥰\nУченица сама написала ❤️\nВпереди 2 двухдневных по 10.000 и однодневный 10.000'],
+ ['Рилсы и воронки','Я вообще не пожалела, что решилась на твоё обучение! Появилось понимание, какие действия к чему ведут, поэтому поиск клиентов не кажется страшным. Мои рилсы стали хвалить, даже просят помочь сделать так же 😁 А делать воронки я не умела, пришла полным нулём'],
+ ['Не страшно повышать цены','Проработали мой страх, связанный с ценами. Теперь не страшно повышать. Прямо уверенности добавилось 🔝'],
+ ['Решилась за час','После множества созвонов с наставниками у меня даже на 50% не возникало желания зайти на обучение. И наверное час не прошёл после созвона с Катей, как я решилась зайти, о чём не пожалела ни на минуту!'],
+ ['Вышла из выгорания','Я прям осознала, как надо работать, чтобы был желаемый результат. Благодаря тебе я наконец-то вышла из выгорания, чётко понимаю, что хочу и как это сделать, и стала более дисциплинированной. Ни разу не пожалела, что купила у тебя наставничество']
+];
+const shots=document.getElementById('shots');
+const tm=['11:28','15:49','08:49','09:52','13:02','16:27','20:14','13:14','11:27','11:55','23:49','23:16','22:25','14:19','19:54','15:44'];
+shots.innerHTML=RV.map((r,i)=>`<figure class="bub" aria-label="Отзыв: ${r[0]}">${r[1].split('\n\n').map((p,j,a)=>`<div class="msg">${p.replace(/\n/g,'<br>')}${j===a.length-1?`<time>${tm[i%tm.length]}</time>`:''}</div>`).join('')}</figure>`).join('');
+document.querySelectorAll('[data-sc]').forEach(b=>b.onclick=()=>shots.scrollBy({left:+b.dataset.sc*(shots.querySelector('.bub').offsetWidth+18)*2,behavior:'smooth'}));
+const CV=[
+ ['irina','«Цель была продать на 35 000. Сейчас уже 42 000»','Ирина Носова'],
+ ['astrid','«Лям в совместной работе уже к 2,5 неделе»','Локи · @loky_ognev'],
+ ['r18','«У нас пошли первые клиенты на первых неделях работы»','Ученица'],
+ ['ksusha1','«Создали продукт ценностью 85 тыс и продали»','Ксюша'],
+ ['r8','«Я ни капельки не пожалела»','Ученица'],
+ ['r17','«Спасибо за всё, что ты дала»','Ученица'],
+ ['r3','Эмоции после разбора в чате потока','Ученица'],
+ ['ksusha2','«Катя, хочу выразить огромную благодарность»','Ксюша']];
+document.getElementById('circles').insertAdjacentHTML('afterbegin',CV.map(c=>`<div class="vc"><div class="vbox" data-v="video/${c[0]}.mp4" data-p="video/${c[0]}.jpg"><button class="pl" type="button" aria-label="Смотреть отзыв"></button></div><p>${c[1]}</p><small>${c[2]}</small></div>`).join(''));
+const circ=document.getElementById('circles');
+const vio=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){vio.disconnect();document.querySelectorAll('.vbox video').forEach(toBlob)}},{rootMargin:'800px'});requestAnimationFrame(()=>circ.scrollLeft=0);
+document.querySelectorAll('[data-cc]').forEach(b=>b.onclick=()=>circ.scrollBy({left:+b.dataset.cc*320,behavior:'smooth'}));
+const toBlob=v=>{if(v._ld)return v._ld;const u=v.dataset.src;v._ld=(u.startsWith('blob:')?Promise.resolve(u):fetch(u).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(b))).then(x=>{v.src=x;v.load();return x}).catch(()=>{v.src=u;return u});return v._ld};
+document.querySelectorAll('.vbox').forEach(box=>{
+ const v=document.createElement('video');v.dataset.src=box.dataset.v;v.poster=box.dataset.p;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.setAttribute('webkit-playsinline','');box.prepend(v);
+ box.addEventListener('click',async()=>{document.querySelectorAll('.vbox video').forEach(o=>{if(o!==v){o.pause();o.parentNode.classList.remove('on')}});
+  if(v.paused){box.classList.add('on');if(!v.src)await toBlob(v);v.muted=false;const p=v.play();if(p&&p.catch)p.then(()=>goal('play_review')).catch(()=>{v.muted=true;v.play().catch(()=>box.classList.remove('on'))})}else{v.pause();box.classList.remove('on')}});
+ v.addEventListener('ended',()=>box.classList.remove('on'));
+});
+vio.observe(document.getElementById('video'));
+
+const cnt=document.querySelectorAll('[data-n]');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||reduce)return;io.unobserve(e.target);const el=e.target,to=+el.dataset.n,t0=performance.now();
+ const f=t=>{const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-(1-k)**3))+'+';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
+cnt.forEach(c=>io.observe(c));
+
+if(CONFIG.requisites)document.getElementById('req').textContent=CONFIG.requisites;
+if(CONFIG.policyUrl)document.querySelectorAll('.pol').forEach(a=>{a.href=CONFIG.policyUrl;a.target='_blank'});
+if(CONFIG.lessonUrl)document.getElementById('lesson').href=CONFIG.lessonUrl;
+document.getElementById('lesson').addEventListener('click',()=>goal('lesson_click'));
+document.getElementById('tg2').href='https://t.me/'+CONFIG.tg+'?text='+encodeURIComponent('АУДИТ');document.getElementById('tgch').href=CONFIG.tgChannel;
+
+/* квиз и бесплатный материал */
+const ov=document.getElementById('ov'),mb=document.getElementById('mb');
+const Q=[
+ ['Чем ты занимаешься?',['Психолог, коуч, наставник','Бьюти-мастер','Онлайн-школа или курс','Другая экспертность']],
+ ['Сколько новых клиентов приходит в месяц?',['0–5','5–15','15–30','Больше 30']],
+ ['Что мешает больше всего?',['Нет заявок из блога','Охваты есть, а продаж нет','Не знаю, что постить','Реклама не окупается']]
+];
+let ans=[];
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const contact=(title,sub,kind)=>{mb.innerHTML=`<h3>${title}</h3><p class="q">${sub}</p>
+ <label for="qn">Имя</label><input id="qn" autocomplete="given-name" placeholder="Как к тебе обращаться">
+ <label for="qc">Телефон или ник в Telegram</label><input id="qc" placeholder="+7 900 000-00-00 или @nick"><div class="err" id="qe"></div>
+ <button class="btn" type="button" id="qs">Получить подарок</button>`;
+ document.getElementById('qs').onclick=async()=>{const n=document.getElementById('qn').value.trim(),c=document.getElementById('qc').value.trim();
+  if(!n||c.length<4){document.getElementById('qe').textContent='Заполни имя и контакт';return}
+  const msg=(kind==='quiz'?`Квиз с подарком\n${Q.map((q,i)=>q[0]+' '+(ans[i]||'—')).join('\n')}`:'Хочу 5 способов привлечения клиентов')+`\nИмя: ${n}\nКонтакт: ${c}`;
+  try{await navigator.clipboard.writeText(msg)}catch(e){}goal(kind==='quiz'?'quiz_lead':'free_lead');
+  if(kind==='free'&&CONFIG.freeUrl){mb.innerHTML=`<div class="ok"><h3>Готово!</h3><p>Забирай свои 5 способов по кнопке.</p><a class="btn" href="${esc(CONFIG.freeUrl)}" target="_blank" rel="noopener">Скачать</a></div>`;return}
+  mb.innerHTML=`<div class="ok"><h3>Почти готово!</h3><p>Текст заявки скопирован. Отправь его мне в Telegram, и я пришлю подарок.</p><a class="btn" href="https://t.me/${CONFIG.tg}" target="_blank" rel="noopener">Открыть Telegram</a></div>`}};
+const step=i=>{if(i>=Q.length){contact('Твой подарок ждёт','Оставь контакт, и я пришлю подарок и разбор по твоим ответам.','quiz');return}
+ mb.innerHTML=`<h3>Квиз с подарком</h3><div class="bar"><i style="width:${(i+1)/(Q.length+1)*100}%"></i></div><p class="q">Вопрос ${i+1} из ${Q.length}</p><p style="font:600 20px/1.3 'Playfair Display',serif;color:var(--br);margin:0 0 14px">${Q[i][0]}</p><div class="opts">${Q[i][1].map(o=>`<button type="button">${o}</button>`).join('')}</div>`;
+ mb.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{ans[i]=b.textContent;step(i+1)})};
+const audit=()=>{mb.innerHTML=`<h3>Бесплатный аудит</h3><p class="q">Анкета займёт 1 минуту. После неё мы напишем тебе и подберём время.</p>
+ <label for="an">Имя</label><input id="an" autocomplete="given-name" placeholder="Как к тебе обращаться">
+ <label for="ac">Телефон или ник в Telegram</label><input id="ac" placeholder="+7 900 000-00-00 или @nick">
+ <label for="ai">Чем ты занимаешься</label><input id="ai" placeholder="Психолог, коуч, мастер…">
+ <label for="ab">Ссылка на блог</label><input id="ab" placeholder="instagram.com/… или vk.com/…">
+ <label for="ag">Сколько хочешь зарабатывать в месяц</label><input id="ag" placeholder="Например, 300 000 ₽">
+ <label for="aq">Главный запрос</label><input id="aq" placeholder="Что хочешь решить на аудите">
+ <div class="err" id="ae"></div><button class="btn" type="button" id="as">Записаться на бесплатный аудит</button>`;
+ document.getElementById('as').onclick=async()=>{const g=id=>document.getElementById(id).value.trim();
+  if(!g('an')||g('ac').length<4){document.getElementById('ae').textContent='Заполни имя и контакт';return}
+  const msg=`АУДИТ\nАнкета на бесплатный аудит\nИмя: ${g('an')}\nКонтакт: ${g('ac')}\nНиша: ${g('ai')||'—'}\nБлог: ${g('ab')||'—'}\nЦель по доходу: ${g('ag')||'—'}\nЗапрос: ${g('aq')||'—'}`;
+  try{await navigator.clipboard.writeText(msg)}catch(e){}goal('lead');
+  mb.innerHTML=`<div class="ok"><h3>Анкета готова!</h3><p>Текст скопирован. Отправь его мне в Telegram, чтобы забронировать место на бесплатный аудит.</p><a class="btn" href="https://t.me/${CONFIG.tg}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Отправить в Telegram</a></div>`}};
+const open=k=>{ans=[];if(k==='audit'){audit();goal('audit_open')}else if(k==='quiz'){step(0);goal('quiz_open')}else{contact('5 способов привлечения клиентов','Бесплатный материал: куда оставить, чтобы я прислала?','free');goal('free_open')}ov.classList.add('on')};
+document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.open)}));
+document.getElementById('x').onclick=()=>ov.classList.remove('on');
+ov.addEventListener('click',e=>{if(e.target===ov)ov.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')ov.classList.remove('on')});
+
+function goal(g){try{if(CONFIG.vkPixel)(window._tmr=window._tmr||[]).push({type:'reachGoal',id:CONFIG.vkPixel,goal:g})}catch(e){}}
+if(CONFIG.vkPixel){window._tmr=window._tmr||[];_tmr.push({id:CONFIG.vkPixel,type:'pageView',start:Date.now()});const s=document.createElement('script');s.async=true;s.src='https://top-fwz1.mail.ru/js/code.js';document.head.appendChild(s)}
+
+document.querySelectorAll('a[href="#cases"],a[href*="otz_kates"]').forEach(a=>a.addEventListener('click',()=>goal('click_cases')));
+
+const v=id=>document.getElementById(id).value.trim();
+const se=(id,m)=>{document.getElementById('e-'+id).textContent=m};
+document.getElementById('f').addEventListener('submit',async e=>{
+ e.preventDefault();let ok=true;se('name','');se('contact','');se('ok','');
+ if(!v('name')){se('name','Напиши, как к тебе обращаться');ok=false}
+ if(v('contact').length<4){se('contact','Оставь телефон или ник');ok=false}
+ if(!document.getElementById('ok').checked){se('ok','Нужно согласие на обработку данных');ok=false}
+ if(!ok)return;
+ const msg=`Заявка на аудит\nИмя: ${v('name')}\nКонтакт: ${v('contact')}\nНиша/блог: ${v('niche')||'—'}`;
+ try{await navigator.clipboard.writeText(msg)}catch(err){}
+ goal('lead');document.getElementById('fb').style.display='none';document.getElementById('done').style.display='block';
+});
+}
+</script>
+</body>
+</html>
