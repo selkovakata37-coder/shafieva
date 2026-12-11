@@ -63,7 +63,7 @@ a{color:inherit}
 .pic{position:relative;aspect-ratio:1/1.04;align-self:end}
 .c1{position:absolute;left:-4%;right:-4%;bottom:-8%;aspect-ratio:1;border-radius:50%;background:#f4c1c3}
 .c2{position:absolute;left:10%;right:10%;bottom:4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6b3b8,#eb9097 75%)}
-.me{position:absolute;inset:-4% -2% 0;background:url(photos/hero3.webp) center bottom/contain no-repeat;z-index:1;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
+.me{position:absolute;inset:-4% -2% 0;background:url(hero3.webp) center bottom/contain no-repeat;z-index:1;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
 .notes{position:absolute;z-index:3;left:-6%;top:50%;width:min(66%,320px);display:flex;flex-direction:column;gap:10px;pointer-events:none}
 .nt{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;align-items:start;background:#fffffff0;border-radius:18px 18px 18px 6px;padding:10px 12px;box-shadow:0 16px 34px -16px #5a121666;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both;text-align:left}
 .nt.out{animation:fade .4s forwards}
@@ -244,7 +244,7 @@ form .btn{width:100%;margin-top:14px}
 </style>
 <section class="band audit" id="audit"><div class="wrap">
   <div>
-    <img class="port" src="photos/portrait2.jpg" alt="Екатерина Шафиева">
+    <img class="port" src="portrait2.jpg" alt="Екатерина Шафиева">
     <h2 class="h2">Где твой блог <em>теряет клиентов?</em></h2>
     <p style="margin:14px 0 0;font-size:17px">Разберу бесплатно на личном аудите блога и бизнеса:</p>
     <p style="margin:14px 0 0"><span class="limit">В декабре только 10 мест, дальше запись на январь</span></p>
@@ -343,7 +343,7 @@ const push=()=>{const x=N[ni++%N.length];const d=document.createElement('div');d
  const all=notes.querySelectorAll('.nt:not(.out)');if(all.length>max()){const o=all[0];o.classList.add('out');setTimeout(()=>o.remove(),400)}};
 push();push();if(innerWidth>=860)push();if(!reduce)setInterval(push,2000);
 
-document.getElementById('av').innerHTML=['alena_gru','cosm_elina','ilyushkina_','kretova.ek','k_ogri_nails'].map(n=>`<span style="background-image:url(cases/${n}.jpg);background-size:240%;background-position:50% 12%"></span>`).join('');
+document.getElementById('av').innerHTML=['alena_gru','cosm_elina','ilyushkina_','kretova.ek','k_ogri_nails'].map(n=>`<span style="background-image:url(${n}.jpg);background-size:240%;background-position:50% 12%"></span>`).join('');
 
 const niches=['Психологи','коучи','Бьюти-мастера','нутрициологи','Онлайн-школы','преподаватели','Фитнес-тренеры','стилисты','Продюсеры','эксперты'];
 const r=niches.map(x=>`<span>${x}</span>`).join('');document.getElementById('run').innerHTML=r+r;
@@ -363,7 +363,7 @@ const cases=[
  {n:'@cocos.nailbeauty',a:'45–50 000 ₽',b:'90 000 ₽',d:'«Теперь я знаю подход к каждому клиенту и не боюсь выходить в сторис с говорящей головой. А ещё я теперь куратор у Кати».'},
  {n:'@theonly.nails',a:'0 ₽',b:'60 000 ₽',d:'Создали продукт с упором на продажи: конверсия 90%, клиенты на высокий чек, сотрудничество с крупными брендами, доход от курсов +60 000 ₽.'},
 ];
-document.getElementById('cards').innerHTML=cases.map(c=>`<article class="cs"><div class="nk">${c.n}</div>${c.big?`<div class="ph tx"><b>${c.big}</b><span>₽ в месяц за 6 недель</span></div>`:`<div class="ph" style="background-image:url(${c.img||'cases/'+c.n.slice(1)+'.jpg'})"></div>`}<div class="ab">Точка А: ${c.a}<b>Точка Б: ${c.b}</b></div><p>${c.d}</p></article>`).join('');
+document.getElementById('cards').innerHTML=cases.map(c=>`<article class="cs"><div class="nk">${c.n}</div>${c.big?`<div class="ph tx"><b>${c.big}</b><span>₽ в месяц за 6 недель</span></div>`:`<div class="ph" style="background-image:url(${c.img||''+c.n.slice(1)+'.jpg'})"></div>`}<div class="ab">Точка А: ${c.a}<b>Точка Б: ${c.b}</b></div><p>${c.d}</p></article>`).join('');
 const cards=document.getElementById('cards');document.querySelectorAll('[data-ca]').forEach(b=>b.onclick=()=>cards.scrollBy({left:+b.dataset.ca*(cards.querySelector('.cs').offsetWidth+20)*2,behavior:'smooth'}));
 
 const RV=[
@@ -397,7 +397,7 @@ const CV=[
  ['r17','«Спасибо за всё, что ты дала»','Ученица'],
  ['r3','Эмоции после разбора в чате потока','Ученица'],
  ['ksusha2','«Катя, хочу выразить огромную благодарность»','Ксюша']];
-document.getElementById('circles').insertAdjacentHTML('afterbegin',CV.map(c=>`<div class="vc"><div class="vbox" data-v="video/${c[0]}.mp4" data-p="video/${c[0]}.jpg"><button class="pl" type="button" aria-label="Смотреть отзыв"></button></div><p>${c[1]}</p><small>${c[2]}</small></div>`).join(''));
+document.getElementById('circles').insertAdjacentHTML('afterbegin',CV.map(c=>`<div class="vc"><div class="vbox" data-v="${c[0]}.mp4" data-p="${c[0]}.jpg"><button class="pl" type="button" aria-label="Смотреть отзыв"></button></div><p>${c[1]}</p><small>${c[2]}</small></div>`).join(''));
 const circ=document.getElementById('circles');
 const vio=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){vio.disconnect();document.querySelectorAll('.vbox video').forEach(toBlob)}},{rootMargin:'800px'});requestAnimationFrame(()=>circ.scrollLeft=0);
 document.querySelectorAll('[data-cc]').forEach(b=>b.onclick=()=>circ.scrollBy({left:+b.dataset.cc*320,behavior:'smooth'}));
