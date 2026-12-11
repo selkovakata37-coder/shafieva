@@ -63,7 +63,7 @@ a{color:inherit}
 .pic{position:relative;aspect-ratio:1/1.04;align-self:end}
 .c1{position:absolute;left:-4%;right:-4%;bottom:-8%;aspect-ratio:1;border-radius:50%;background:#f4c1c3}
 .c2{position:absolute;left:10%;right:10%;bottom:4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6b3b8,#eb9097 75%)}
-.me{position:absolute;inset:-4% -2% 0;background:url(hero3.webp) center bottom/contain no-repeat;z-index:1;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
+.me{position:absolute;inset:-4% -2% 0;background:url(photos/hero3.webp) center bottom/contain no-repeat;z-index:1;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
 .notes{position:absolute;z-index:3;left:-6%;top:50%;width:min(66%,320px);display:flex;flex-direction:column;gap:10px;pointer-events:none}
 .nt{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;align-items:start;background:#fffffff0;border-radius:18px 18px 18px 6px;padding:10px 12px;box-shadow:0 16px 34px -16px #5a121666;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both;text-align:left}
 .nt.out{animation:fade .4s forwards}
@@ -89,6 +89,13 @@ a{color:inherit}
 .proof a{font-weight:800;color:var(--red);font-size:15px;text-decoration:underline;text-underline-offset:3px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .ctas .btn{text-align:center;line-height:1.3;padding:14px 34px;max-width:100%}
+.limit{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;line-height:1.3}
+.limit::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);flex:none;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.ctas .limit{flex-basis:auto}
+.ctas .cta-note{flex-basis:100%;margin:0;font-size:14px;color:var(--mute);line-height:1.4}
+.md .list{margin:4px 0 6px}.md .list li{padding:7px 0;font-size:15px}
+.ctas .lesson-lk{flex-basis:100%;font-size:14px;color:var(--br);text-decoration:underline;text-underline-offset:3px;line-height:1.4}
 @media(max-width:860px){
  .hero .wrap{grid-template-columns:1fr;text-align:center}
  .txt{display:contents}
@@ -111,7 +118,7 @@ a{color:inherit}
       <div class="t"><span class="stars">★★★★★</span> <span class="rt">5.0</span><div>Мне доверяют <a href="#reviews" class="lk"><b>1000+</b> довольных учеников</a></div></div>
       <a href="#reviews">Смотреть отзывы →</a><a href="#cases">Перейти в кейсы →</a>
     </div>
-    <div class="ctas"><a class="btn" id="lesson" href="https://t.me/shafievakatya/825" target="_blank" rel="noopener">Смотреть бесплатно урок про все способы привлечения клиентов в 2027 году</a></div>
+    <div class="ctas"><span class="limit">В декабре всего 10 мест на аудит</span><a class="btn" href="#" data-open="audit">Хочу бесплатный разбор блога</a><p class="cta-note">Покажу, где ты теряешь клиентов, и что исправить в первую очередь · бесплатно · онлайн</p><a class="lesson-lk" id="lesson" href="https://t.me/shafievakatya/825" target="_blank" rel="noopener">или посмотри бесплатный урок про способы привлечения клиентов в 2027 →</a></div>
   </div>
 </div></header>
 
@@ -237,8 +244,10 @@ form .btn{width:100%;margin-top:14px}
 </style>
 <section class="band audit" id="audit"><div class="wrap">
   <div>
-    <img class="port" src="portrait2.jpg" alt="Екатерина Шафиева">
-    <h2 class="h2">Бесплатный аудит <em>блога и бизнеса</em></h2>
+    <img class="port" src="photos/portrait2.jpg" alt="Екатерина Шафиева">
+    <h2 class="h2">Где твой блог <em>теряет клиентов?</em></h2>
+    <p style="margin:14px 0 0;font-size:17px">Разберу бесплатно на личном аудите блога и бизнеса:</p>
+    <p style="margin:14px 0 0"><span class="limit">В декабре только 10 мест, дальше запись на январь</span></p>
     <ul class="list">
       <li>Разберу твою рекламу: что сливает бюджет, а что можно усилить</li>
       <li>Сделаю диагностику блога и покажу, где теряются клиенты</li>
@@ -252,11 +261,11 @@ form .btn{width:100%;margin-top:14px}
       <p>Заполни анкету, и мы напишем тебе, чтобы подобрать время.</p>
       <label for="name">Имя</label><input id="name" autocomplete="given-name" placeholder="Как к тебе обращаться"><div class="err" id="e-name"></div>
       <label for="contact">Телефон или ник в Telegram</label><input id="contact" placeholder="+7 900 000-00-00 или @nick"><div class="err" id="e-contact"></div>
-      <label for="niche">Ниша и ссылка на блог</label><input id="niche" placeholder="Психолог, instagram.com/…">
+      <label for="niche">Ниша и ссылка на блог</label><input id="niche" placeholder="Например: психолог, ссылка на блог">
       <label class="agree"><input type="checkbox" id="ok"><span>Согласна на обработку персональных данных и с <a href="policy.html" class="pol">политикой конфиденциальности</a></span></label><div class="err" id="e-ok"></div>
-      <button class="btn" type="submit">Записаться на аудит</button>
+      <button class="btn" type="submit">Хочу разбор бесплатно</button>
     </div>
-    <div class="done" id="done"><h3>Заявка готова!</h3><p>Текст скопирован. Отправь его мне в Telegram, чтобы забронировать место.</p><a class="btn" id="tg2" href="https://t.me/kates_ro" target="_blank" rel="noopener">Открыть Telegram</a></div>
+    <div class="done" id="done"><h3 id="done-h">Заявка отправлена!</h3><p id="done-p">Спасибо! Я напишу тебе в ближайшее время, чтобы подобрать время для аудита. Если хочешь быстрее, напиши мне в Telegram.</p><a class="btn" id="tg2" href="https://t.me/kates_ro" target="_blank" rel="noopener">Открыть Telegram</a></div>
   </form>
 </div></section>
 
@@ -304,7 +313,7 @@ footer a{color:var(--red)}
 <script>
 {
 /* ====== НАСТРОЙКИ ====== */
-const CONFIG={tgChannel:'https://t.me/otz_kates',tg:'kates_ro',vkPixel:'3828224',policyUrl:'policy.html',requisites:'ИП Шафиева Екатерина Романовна · ИНН 022407074073 · ОГРНИП 322028000148834',freeUrl:'',lessonUrl:'https://t.me/shafievakatya/825'}; // lessonUrl — ссылка на Telegram-канал с уроком
+const CONFIG={formUrl:'https://script.google.com/macros/s/AKfycbx28OMY-h2B7pyyJjQq825gsoYOIOb8m_qfx-2XfogM4WxJ6V4278sUrr1OYCUgl0AV/exec',tgChannel:'https://t.me/otz_kates',tg:'kates_ro',vkPixel:'3828224',policyUrl:'policy.html',requisites:'ИП Шафиева Екатерина Романовна · ИНН 022407074073 · ОГРНИП 322028000148834',freeUrl:'',lessonUrl:'https://t.me/shafievakatya/825'}; // lessonUrl — ссылка на Telegram-канал с уроком
 
 const N=[
  {a:'Л',n:'Локи',t:'Катя😱 скажите мне где сделать лям за 2 недели…. Как мы с тобой сделали, не поверят'},
@@ -314,7 +323,6 @@ const N=[
  {a:'Г',n:'Гульнар',t:'бегу покупать себе артефакт новенький мак бук 🥰'},
  {a:'С',n:'Света',t:'Факт за наставничество: 86 500 ₽ и 72 клиента 🔥'},
  {a:'К',s:1,n:'Ксюша',t:'прокомментировала: <em>«УРОК»</em>'},
- {a:'Т',n:'Татьяна',t:'С мая я уже не работаю в салоне, клиенты идут из Инстаграма!'},
  {a:'✓',c:'gr',s:1,n:'Новая запись',t:'Пятница, 15:00'},
  {a:'Д',n:'Диана',t:'С первого созвона смогла продать своё обучение ❤️'},
  {a:'К',n:'Ксения',t:'Это первое обучение, с которого я действительно заработала, почти с первой недели'},
@@ -335,7 +343,7 @@ const push=()=>{const x=N[ni++%N.length];const d=document.createElement('div');d
  const all=notes.querySelectorAll('.nt:not(.out)');if(all.length>max()){const o=all[0];o.classList.add('out');setTimeout(()=>o.remove(),400)}};
 push();push();if(innerWidth>=860)push();if(!reduce)setInterval(push,2000);
 
-document.getElementById('av').innerHTML=['alena_gru','cosm_elina','ilyushkina_','kretova.ek','k_ogri_nails'].map(n=>`<span style="background-image:url(${n}.jpg);background-size:240%;background-position:50% 12%"></span>`).join('');
+document.getElementById('av').innerHTML=['alena_gru','cosm_elina','ilyushkina_','kretova.ek','k_ogri_nails'].map(n=>`<span style="background-image:url(cases/${n}.jpg);background-size:240%;background-position:50% 12%"></span>`).join('');
 
 const niches=['Психологи','коучи','Бьюти-мастера','нутрициологи','Онлайн-школы','преподаватели','Фитнес-тренеры','стилисты','Продюсеры','эксперты'];
 const r=niches.map(x=>`<span>${x}</span>`).join('');document.getElementById('run').innerHTML=r+r;
@@ -350,21 +358,21 @@ const cases=[
  {n:'@purpur_mary',a:'80 000 ₽',b:'240 000 ₽',d:'Сделали запуск офлайн-курсов. Не было понимания продаж, упаковки и прогревов, было много страхов. Вышла на 240 000 ₽ в месяц, умеет продавать и стала узнаваемой.'},
  {n:'@eni_enichka',a:'140 000 ₽',b:'210 000 ₽',d:'Женя хотела выйти на 200 000 ₽ и купить новый аппарат. За 3 недели работы подняли доход до 210 000 ₽, она заказала аппарат и закрыла рассрочку.'},
  {n:'@inad_nailufa',a:'60 000 ₽',b:'164 000 ₽',d:'Аделя пришла за клиентской базой и стабильностью. Доход вырос в 2 раза: 134 000 ₽ за время работы и запись наперёд на 164 000 ₽. Запросы приходят стабильно, база ×2.'},
- {n:'@semenova.nails',a:'30 000 ₽',b:'127 700 ₽',d:'Работала в салоне и очень уставала. За месяц интенсивной работы — 91 000 ₽, за 6 недель — 127 700 ₽. Начала вести сторис, делать прогревы, упаковала Инстаграм и ушла из салона.'},
+ {n:'@semenova.nails',a:'30 000 ₽',b:'127 700 ₽',d:'Работала в салоне и очень уставала. За месяц интенсивной работы — 91 000 ₽, за 6 недель — 127 700 ₽. Начала вести сторис, делать прогревы, упаковала блог и ушла из салона.'},
  {n:'@k_ogri_nails',a:'45 000 ₽',b:'100 000 ₽',d:'Выполняя задачи на 20%, за 6 недель Катя получила кейс, которого сама не ожидала: цель была 75 000 ₽, а сделали 100 000 ₽.'},
  {n:'@cocos.nailbeauty',a:'45–50 000 ₽',b:'90 000 ₽',d:'«Теперь я знаю подход к каждому клиенту и не боюсь выходить в сторис с говорящей головой. А ещё я теперь куратор у Кати».'},
  {n:'@theonly.nails',a:'0 ₽',b:'60 000 ₽',d:'Создали продукт с упором на продажи: конверсия 90%, клиенты на высокий чек, сотрудничество с крупными брендами, доход от курсов +60 000 ₽.'},
 ];
-document.getElementById('cards').innerHTML=cases.map(c=>`<article class="cs"><div class="nk">${c.n}</div>${c.big?`<div class="ph tx"><b>${c.big}</b><span>₽ в месяц за 6 недель</span></div>`:`<div class="ph" style="background-image:url(${c.img||''+c.n.slice(1)+'.jpg'})"></div>`}<div class="ab">Точка А: ${c.a}<b>Точка Б: ${c.b}</b></div><p>${c.d}</p></article>`).join('');
+document.getElementById('cards').innerHTML=cases.map(c=>`<article class="cs"><div class="nk">${c.n}</div>${c.big?`<div class="ph tx"><b>${c.big}</b><span>₽ в месяц за 6 недель</span></div>`:`<div class="ph" style="background-image:url(${c.img||'cases/'+c.n.slice(1)+'.jpg'})"></div>`}<div class="ab">Точка А: ${c.a}<b>Точка Б: ${c.b}</b></div><p>${c.d}</p></article>`).join('');
 const cards=document.getElementById('cards');document.querySelectorAll('[data-ca]').forEach(b=>b.onclick=()=>cards.scrollBy({left:+b.dataset.ca*(cards.querySelector('.cs').offsetWidth+20)*2,behavior:'smooth'}));
 
 const RV=[
  ['86 500 ₽ и 72 клиента','факт заработанных денег за наставничество: 86 500\nфакт клиентов за наставничество: 72\n⁃ заработала 50 000 (хехе, даже больше!)\n⁃ нашла 30 клиенток (больше чем в 2 раза!)\n⁃ научилась искать свою целевую аудиторию\n⁃ стала более уверенной в своей работе'],
- ['Ушла из салона','С мая я уже не работаю в салоне, хотя изначально думала что уволюсь только в июне или июле. Но оказалось всё намного быстрее и даже лучше, чем я ожидала. Я наконец-то начала вести Инстаграм и удивлена, что оттуда сейчас идут клиенты 🥳'],
+ ['Ушла из салона','С мая я уже не работаю в салоне, хотя изначально думала что уволюсь только в июне или июле. Но оказалось всё намного быстрее и даже лучше, чем я ожидала. Я наконец-то начала вести [блог] и удивлена, что оттуда сейчас идут клиенты 🥳'],
  ['139 400 ₽ в месяц','Цели на курс наставничества:\n✓ Увеличить заработок до 130.000₽ в месяц (139.400₽)\n✓ Увеличить продажи курсов (продала 4 курса стоимостью 52.000₽)\n✓ Заработать до 20 сентября 150.000₽ (203.400₽)\n\nБлагодарна себе за такой шаг поработать с наставником, это был крутой опыт 🔥❤️'],
  ['128 300 ₽ за наставничество','За время наставничества\nДоход факт: 128 300\nКлиентов факт: 80\nПроцедур факт: 87\nНовых клиентов факт: 16'],
  ['Блог ожил: 0 → 4 клиента','До тебя мой блог просто мёртв был — я завела этот аккаунт в 2023 году, и он принёс мне 0 клиентов. А за время нашего сотрудничества — уже 4. Я наконец-то выкладываю рилсы, карусели, блог ожил. Ты первый наставник, которому действительно важен результат, и это видно ❤️'],
- ['Цели выполнены','Ощутимые цели выполнила:\n1500 подписчиков в Инстаграм\nЗаработать 50к за курс\nУвеличить продажи в 2 раза\nУвеличить охваты в 2 раза\n\nНеощутимые: проработать страхи, увеличить средний чек через ценность продукта и самоценность'],
+ ['Цели выполнены','Ощутимые цели выполнила:\n1500 подписчиков в [блоге]\nЗаработать 50к за курс\nУвеличить продажи в 2 раза\nУвеличить охваты в 2 раза\n\nНеощутимые: проработать страхи, увеличить средний чек через ценность продукта и самоценность'],
  ['Продажа с первого созвона','Сделала 2 продажи за время обучения с тобой, хотя когда заходила, очень боялась, что даже ни одной не сделаю. Продала с первого раза первый свой курс, и мотивация поднялась делать дальше 🔥 Больше половины стоимости курса отбила!'],
  ['Чек 7 800 ₽','Клиентку отпустила, чек на 7800\nЭто у меня первый такой 💪'],
  ['Новые записи','Записались на титановую нить 👍\nСегодня ещё одна девочка новая записалась, на маникюр.\nЕсли честно, я очень рада, что записалась к тебе. Я вижу, что если всё правильно и контролированно делать, успех неизбежен 😁'],
@@ -389,7 +397,7 @@ const CV=[
  ['r17','«Спасибо за всё, что ты дала»','Ученица'],
  ['r3','Эмоции после разбора в чате потока','Ученица'],
  ['ksusha2','«Катя, хочу выразить огромную благодарность»','Ксюша']];
-document.getElementById('circles').insertAdjacentHTML('afterbegin',CV.map(c=>`<div class="vc"><div class="vbox" data-v="${c[0]}.mp4" data-p="${c[0]}.jpg"><button class="pl" type="button" aria-label="Смотреть отзыв"></button></div><p>${c[1]}</p><small>${c[2]}</small></div>`).join(''));
+document.getElementById('circles').insertAdjacentHTML('afterbegin',CV.map(c=>`<div class="vc"><div class="vbox" data-v="video/${c[0]}.mp4" data-p="video/${c[0]}.jpg"><button class="pl" type="button" aria-label="Смотреть отзыв"></button></div><p>${c[1]}</p><small>${c[2]}</small></div>`).join(''));
 const circ=document.getElementById('circles');
 const vio=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){vio.disconnect();document.querySelectorAll('.vbox video').forEach(toBlob)}},{rootMargin:'800px'});requestAnimationFrame(()=>circ.scrollLeft=0);
 document.querySelectorAll('[data-cc]').forEach(b=>b.onclick=()=>circ.scrollBy({left:+b.dataset.cc*320,behavior:'smooth'}));
@@ -421,33 +429,48 @@ const Q=[
  ['Что мешает больше всего?',['Нет заявок из блога','Охваты есть, а продаж нет','Не знаю, что постить','Реклама не окупается']]
 ];
 let ans=[];
+const send=async data=>{if(!CONFIG.formUrl)return false;data.source=location.search||'';data.page=location.href.split('?')[0];
+ try{await fetch(CONFIG.formUrl,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});return true}catch(e){return false}};
+const agreeBox=id=>`<label class="agree"><input type="checkbox" id="${id}"><span>Согласна на обработку персональных данных и с <a href="${CONFIG.policyUrl}" target="_blank">политикой конфиденциальности</a></span></label>`;
+const sent=(ok,msg,title)=>{if(ok){mb.innerHTML=`<div class="ok"><h3>Заявка отправлена!</h3><p>Спасибо! Я напишу тебе в ближайшее время. Если хочешь быстрее, напиши мне в Telegram.</p><a class="btn" href="https://t.me/${CONFIG.tg}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Написать в Telegram</a></div>`;return}
+ mb.innerHTML=`<div class="ok"><h3>${title}</h3><p>Текст заявки скопирован. Отправь его мне в Telegram, чтобы я точно его получила.</p><a class="btn" href="https://t.me/${CONFIG.tg}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Отправить в Telegram</a></div>`};
 const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const contact=(title,sub,kind)=>{mb.innerHTML=`<h3>${title}</h3><p class="q">${sub}</p>
  <label for="qn">Имя</label><input id="qn" autocomplete="given-name" placeholder="Как к тебе обращаться">
- <label for="qc">Телефон или ник в Telegram</label><input id="qc" placeholder="+7 900 000-00-00 или @nick"><div class="err" id="qe"></div>
+ <label for="qc">Телефон или ник в Telegram</label><input id="qc" placeholder="+7 900 000-00-00 или @nick">
+ ${agreeBox('qok')}<div class="err" id="qe"></div>
  <button class="btn" type="button" id="qs">Получить подарок</button>`;
- document.getElementById('qs').onclick=async()=>{const n=document.getElementById('qn').value.trim(),c=document.getElementById('qc').value.trim();
+ document.getElementById('qs').onclick=async ev=>{const n=document.getElementById('qn').value.trim(),c=document.getElementById('qc').value.trim();
   if(!n||c.length<4){document.getElementById('qe').textContent='Заполни имя и контакт';return}
-  const msg=(kind==='quiz'?`Квиз с подарком\n${Q.map((q,i)=>q[0]+' '+(ans[i]||'—')).join('\n')}`:'Хочу 5 способов привлечения клиентов')+`\nИмя: ${n}\nКонтакт: ${c}`;
-  try{await navigator.clipboard.writeText(msg)}catch(e){}goal(kind==='quiz'?'quiz_lead':'free_lead');
+  if(!document.getElementById('qok').checked){document.getElementById('qe').textContent='Нужно согласие на обработку данных';return}
+  ev.target.disabled=true;ev.target.textContent='Отправляю…';
+  const quiz=Q.map((q,i)=>q[0]+' '+(ans[i]||'—')).join('\n');
+  const msg=(kind==='quiz'?`Квиз с подарком\n${quiz}`:'Хочу 5 способов привлечения клиентов')+`\nИмя: ${n}\nКонтакт: ${c}`;
+  goal(kind==='quiz'?'quiz_lead':'free_lead');
+  const ok=await send({type:kind==='quiz'?'Квиз':'Бесплатный материал',name:n,contact:c,quiz:kind==='quiz'?quiz:''});
+  if(!ok){try{await navigator.clipboard.writeText(msg)}catch(e){}}
   if(kind==='free'&&CONFIG.freeUrl){mb.innerHTML=`<div class="ok"><h3>Готово!</h3><p>Забирай свои 5 способов по кнопке.</p><a class="btn" href="${esc(CONFIG.freeUrl)}" target="_blank" rel="noopener">Скачать</a></div>`;return}
-  mb.innerHTML=`<div class="ok"><h3>Почти готово!</h3><p>Текст заявки скопирован. Отправь его мне в Telegram, и я пришлю подарок.</p><a class="btn" href="https://t.me/${CONFIG.tg}" target="_blank" rel="noopener">Открыть Telegram</a></div>`}};
+  sent(ok,msg,'Почти готово!')}};
 const step=i=>{if(i>=Q.length){contact('Твой подарок ждёт','Оставь контакт, и я пришлю подарок и разбор по твоим ответам.','quiz');return}
  mb.innerHTML=`<h3>Квиз с подарком</h3><div class="bar"><i style="width:${(i+1)/(Q.length+1)*100}%"></i></div><p class="q">Вопрос ${i+1} из ${Q.length}</p><p style="font:600 20px/1.3 'Playfair Display',serif;color:var(--br);margin:0 0 14px">${Q[i][0]}</p><div class="opts">${Q[i][1].map(o=>`<button type="button">${o}</button>`).join('')}</div>`;
  mb.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{ans[i]=b.textContent;step(i+1)})};
-const audit=()=>{mb.innerHTML=`<h3>Бесплатный аудит</h3><p class="q">Анкета займёт 1 минуту. После неё мы напишем тебе и подберём время.</p>
+const audit=()=>{mb.innerHTML=`<h3>Бесплатный разбор блога</h3><p class="q">Что ты получишь на аудите:</p>
+ <ul class="list"><li>Покажу, где блог и реклама теряют клиентов</li><li>Скажу, что исправить в первую очередь</li><li>Дам стратегию привлечения клиентов на 2 месяца</li></ul>
+ <p class="q"><span class="limit">В декабре только 10 мест</span></p>
+ <p class="q">Оставь контакт, и я напишу тебе, чтобы подобрать время. Если места в декабре закончатся, запишу тебя на первые дни января. Анкета займёт 30 секунд.</p>
  <label for="an">Имя</label><input id="an" autocomplete="given-name" placeholder="Как к тебе обращаться">
  <label for="ac">Телефон или ник в Telegram</label><input id="ac" placeholder="+7 900 000-00-00 или @nick">
- <label for="ai">Чем ты занимаешься</label><input id="ai" placeholder="Психолог, коуч, мастер…">
- <label for="ab">Ссылка на блог</label><input id="ab" placeholder="instagram.com/… или vk.com/…">
- <label for="ag">Сколько хочешь зарабатывать в месяц</label><input id="ag" placeholder="Например, 300 000 ₽">
- <label for="aq">Главный запрос</label><input id="aq" placeholder="Что хочешь решить на аудите">
- <div class="err" id="ae"></div><button class="btn" type="button" id="as">Записаться на бесплатный аудит</button>`;
- document.getElementById('as').onclick=async()=>{const g=id=>document.getElementById(id).value.trim();
-  if(!g('an')||g('ac').length<4){document.getElementById('ae').textContent='Заполни имя и контакт';return}
-  const msg=`АУДИТ\nАнкета на бесплатный аудит\nИмя: ${g('an')}\nКонтакт: ${g('ac')}\nНиша: ${g('ai')||'—'}\nБлог: ${g('ab')||'—'}\nЦель по доходу: ${g('ag')||'—'}\nЗапрос: ${g('aq')||'—'}`;
-  try{await navigator.clipboard.writeText(msg)}catch(e){}goal('lead');
-  mb.innerHTML=`<div class="ok"><h3>Анкета готова!</h3><p>Текст скопирован. Отправь его мне в Telegram, чтобы забронировать место на бесплатный аудит.</p><a class="btn" href="https://t.me/${CONFIG.tg}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Отправить в Telegram</a></div>`}};
+ <label for="ab">Ниша и ссылка на блог</label><input id="ab" placeholder="Например: психолог, ссылка на блог">
+ ${agreeBox('aok')}<div class="err" id="ae"></div><button class="btn" type="button" id="as">Хочу разбор бесплатно</button>`;
+ document.getElementById('as').onclick=async ev=>{const g=id=>document.getElementById(id).value.trim();const ae=document.getElementById('ae');
+  if(!g('an')||g('ac').length<4){ae.textContent='Заполни имя и контакт';return}
+  if(!document.getElementById('aok').checked){ae.textContent='Нужно согласие на обработку данных';return}
+  ev.target.disabled=true;ev.target.textContent='Отправляю…';
+  const msg=`АУДИТ\nАнкета на бесплатный аудит\nИмя: ${g('an')}\nКонтакт: ${g('ac')}\nНиша и блог: ${g('ab')||'—'}`;
+  goal('lead');
+  const ok=await send({type:'Аудит',name:g('an'),contact:g('ac'),blog:g('ab')});
+  if(!ok){try{await navigator.clipboard.writeText(msg)}catch(e){}}
+  sent(ok,msg,'Анкета готова!')}};
 const open=k=>{ans=[];if(k==='audit'){audit();goal('audit_open')}else if(k==='quiz'){step(0);goal('quiz_open')}else{contact('5 способов привлечения клиентов','Бесплатный материал: куда оставить, чтобы я прислала?','free');goal('free_open')}ov.classList.add('on')};
 document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.open)}));
 document.getElementById('x').onclick=()=>ov.classList.remove('on');
@@ -467,9 +490,14 @@ document.getElementById('f').addEventListener('submit',async e=>{
  if(v('contact').length<4){se('contact','Оставь телефон или ник');ok=false}
  if(!document.getElementById('ok').checked){se('ok','Нужно согласие на обработку данных');ok=false}
  if(!ok)return;
- const msg=`Заявка на аудит\nИмя: ${v('name')}\nКонтакт: ${v('contact')}\nНиша/блог: ${v('niche')||'—'}`;
- try{await navigator.clipboard.writeText(msg)}catch(err){}
- goal('lead');document.getElementById('fb').style.display='none';document.getElementById('done').style.display='block';
+ const msg=`АУДИТ\nЗаявка на аудит\nИмя: ${v('name')}\nКонтакт: ${v('contact')}\nНиша/блог: ${v('niche')||'—'}`;
+ const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Отправляю…';
+ goal('lead');
+ const sentOk=await send({type:'Аудит',name:v('name'),contact:v('contact'),blog:v('niche')});
+ if(!sentOk){try{await navigator.clipboard.writeText(msg)}catch(err){}
+  document.getElementById('done-h').textContent='Заявка готова!';document.getElementById('done-p').textContent='Текст скопирован. Отправь его мне в Telegram, чтобы забронировать место.'}
+ document.getElementById('tg2').href='https://t.me/'+CONFIG.tg+'?text='+encodeURIComponent(msg);
+ document.getElementById('fb').style.display='none';document.getElementById('done').style.display='block';
 });
 }
 </script>
